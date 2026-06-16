@@ -2,7 +2,7 @@
 ---
 I'm Aashi aka midnightcipher🌙
 ---
-🎓 Computer Science Student | 💻 Aspiring Backend Developer | 🔐 Cybersecurity Enthusiast  
+🎓 Computer Science Student | 💻 Backend Developer in Progress | 🔐 Cybersecurity Enthusiast  
 
 ---
 
