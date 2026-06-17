@@ -1,6 +1,6 @@
 # Hiii, welcome to my digital workshop💃
 ---
-I'm Aashi aka midnightcipher🌙
+I'm Aashi☺️🌞
 ---
 🎓 Computer Science Student | 💻 Backend Developer in Progress | 🔐 Cybersecurity Enthusiast  
 
