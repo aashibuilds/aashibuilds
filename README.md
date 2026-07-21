@@ -25,7 +25,8 @@ Driven by curiosity. Built through consistency.
 💻 Languages I Know:
 - Python 🐍  
 - HTML 🌐  
-- SQL 🗄️  
+- SQL 🗄️
+- C ⚙️
 
 📚 Currently Learning:
 - C++ ⚙️  
@@ -35,7 +36,7 @@ Driven by curiosity. Built through consistency.
 - Java ☕  
 - JavaScript ⚡  
 
-🔐 Cybersecurity Interests:
+🔐 Cybersecurity Learning:
 - Ethical Hacking 🧩 
 - Networking Fundamentals 🛠
 - Linux Basics ⛓
@@ -88,8 +89,8 @@ A basic personal website built using HTML showcasing my skills and projects.
 ## 📫 Connect With Me
 
 📧 Email:  
-💼 LinkedIn:  
-🐙 GitHub:    
+💼 LinkedIn:  aashibuilds
+🐙 GitHub:   aashibuilds 
 
 ---
 
